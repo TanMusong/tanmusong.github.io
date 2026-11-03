@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  --background: #154599;
+  --foreground: #fff;
+  --page-gutter: 40px;
+  --edge-space: 40px;
+  --brand-width: 122px;
+  --smile-width: 250px;
+  --nav-gap: 42px;
+}
+
+* { box-sizing: border-box; }
+html, body { min-width: 0; min-height: 100%; margin: 0; }
+body {
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow-x: hidden;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+.brand { position: fixed; z-index: 1; top: var(--edge-space); left: var(--edge-space); }
+.brand-logo { display: block; width: min(var(--brand-width), 28vw); height: auto; }
+.main-content {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  padding: 100px var(--page-gutter);
+}
+.smile-logo {
+  display: block;
+  width: min(var(--smile-width), 48vw, 40vh);
+  height: auto;
+  transition: transform 450ms ease-in-out;
+}
+.site-nav {
+  position: fixed;
+  right: var(--edge-space);
+  bottom: var(--edge-space);
+  left: var(--edge-space);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px var(--nav-gap);
+}
+.site-nav a {
+  color: rgb(255 255 255 / 82%);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.12em;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color 180ms ease-in-out;
+}
+.site-nav a:hover, .site-nav a:focus-visible { color: #fff; }
+.site-nav a:focus-visible { outline: 1px solid currentColor; outline-offset: 5px; }
+@media (hover: hover) and (pointer: fine) {
+  .smile-logo:hover { transform: translateY(-20px) rotate(6deg) scale(1.04); }
+}
+@media (max-width: 600px) {
+  :root { --edge-space: 22px; --page-gutter: 22px; --nav-gap: 20px; }
+  .brand-logo { width: min(160px, 36vw); }
+  .smile-logo { width: min(210px, 58vw, 34vh); }
+  .site-nav a { font-size: 12px; }
+}
+@media (max-height: 520px) {
+  :root { --edge-space: 20px; }
+  .main-content { padding-top: 70px; padding-bottom: 70px; }
+  .smile-logo { width: min(180px, 30vh, 40vw); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
