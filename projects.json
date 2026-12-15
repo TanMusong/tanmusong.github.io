@@ -1,0 +1,110 @@
+[
+  {
+    "id": "vault-flow",
+    "name": "Vault Flow",
+    "cover": "./images/projects/vault-flow.png",
+    "visualBackground": "#0b0d10",
+    "summary": "定时驱动社交媒体内容下载平台",
+    "language": ["VibeCoding", "NodeJS"],
+    "status": "已发布",
+    "description": "数据收集癖，看到好看的<del>擦边</del>小视频就要保存一下。",
+    "detailDescription": "下载了，就没再看过。",
+    "images": [
+      { "src": "./images/projects/vault-flow-screenshot-1.jpg" },
+      { "src": "./images/projects/vault-flow-screenshot-2.jpg" },
+      { "src": "./images/projects/vault-flow-screenshot-3.jpg" }
+    ],
+    "tags": ["VibeCoding", "Windows", "Docker", "开源"],
+    "link": {
+      "label": "GitHub 项目主页",
+      "href": "https://github.com/vault-flow/",
+      "target": "_blank"
+    }
+  },
+  {
+    "id": "live-buddy",
+    "name": "播伴",
+    "cover": "./images/projects/live-buddy.png",
+    "visualBackground": "#111317",
+    "summary": "自动化抖音直播场控",
+    "language": ["VibeCoding", "NodeJS"],
+    "status": "已发布",
+    "description": "深情不及久伴，那就写个久伴机器人",
+    "detailDescription": "给当主播的朋友写的，跑下来发现，AI生成的天花乱坠，不如只配置一个“欢迎 xxx”更有活人感。白瞎token了。",
+    "images": [
+      { "src": "./images/projects/live-buddy-screenshot-1.jpg" },
+      { "src": "./images/projects/live-buddy-screenshot-2.jpg" },
+      { "src": "./images/projects/live-buddy-screenshot-3.jpg" },
+      { "src": "./images/projects/live-buddy-screenshot-4.jpg" }
+    ],
+    "tags": ["VibeCoding", "Windows", "Docker"]
+  },
+  {
+    "id": "block",
+    "name": "彩色方阵",
+    "cover": "./images/projects/block.png",
+    "visualBackground": "#203e83",
+    "summary": "方块填充消除小游戏",
+    "language": ["TypeScript"],
+    "status": "已发布",
+    "description": "热门玩法，凑个热闹",
+    "detailDescription": "BlockBlast排行高还是有道理的，我的算法策略像粑粑",
+    "images": [
+      { "src": "./images/projects/block-screenshot-1.jpg" },
+      { "src": "./images/projects/block-screenshot-2.jpg" },
+      { "src": "./images/projects/block-screenshot-3.jpg" },
+      { "src": "./images/projects/block-screenshot-4.jpg" }
+    ],
+    "tags": ["CocosCreator", "小游戏"],
+    "platforms": [
+      {
+        "name": "微信小游戏",
+        "qrImage": "./images/projects/block-qr.jpg",
+        "caption": "微信扫一扫，打开小游戏"
+      }
+    ]
+  },
+  {
+    "id": "skiing",
+    "name": "极速雪道",
+    "cover": "./images/projects/skiing.png",
+    "visualBackground": "#e8f3ff",
+    "summary": "操控躲避障碍小游戏",
+    "language": ["TypeScript"],
+    "status": "已发布",
+    "description": "上线流程测试项目，麻雀虽小，确实很小。",
+    "detailDescription": "三天工作量的示例项目，只是想测试一下微信发布流程。既然uv够了，那就再接个广告。",
+    "images": [
+      { "src": "./images/projects/skiing-screenshot-1.jpg" },
+      { "src": "./images/projects/skiing-screenshot-2.jpg" },
+      { "src": "./images/projects/skiing-screenshot-3.jpg" }
+    ],
+    "tags": ["CocosCreator", "小游戏"],
+    "platforms": [
+      {
+        "name": "微信小游戏",
+        "qrImage": "./images/projects/skiing-qr.jpg",
+        "caption": "微信扫一扫，打开小游戏"
+      }
+    ]
+  },
+  {
+    "id": "dev-game",
+    "name": "Project: FB",
+    "cover": "./images/projects/fb.png",
+    "visualBackground": "#fdba20",
+    "summary": "三消堆叠",
+    "language": ["TypeScript"],
+    "status": "开发中",
+    "description": "看到一个喜欢的UI设计图，就想给它做出来",
+    "detailDescription": "软著卡三个月了。",
+    "images": [
+      { "src": "./images/projects/fb-screenshot-1.jpg" }
+
+    ],
+    "tags": ["CocosCreator", "小游戏"],
+    "platforms": [
+      
+    ]
+  }
+]

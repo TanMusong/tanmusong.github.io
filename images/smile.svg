@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 210" role="img" aria-labelledby="title">
+  <title id="title">TMS smile</title>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="11" d="M105 15C50 15 15 52 15 105c0 55 40 90 95 90s95-37 95-90c0-27-13-43-30-53-13-8-20-20-33-29-12-7-24-8-37-8Z"/>
+    <path stroke-width="9" d="M104 58c-1 10 1 15 10 15 8 0 14-2 18-5"/>
+    <circle cx="76" cy="44" r="7.5" fill="#fff" stroke="none"/>
+    <circle cx="158" cy="79" r="7.5" fill="#fff" stroke="none"/>
+  </g>
+</svg>

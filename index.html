@@ -1,25 +1,88 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#071A35">
-  <title>TMS</title>
+  <meta name="theme-color" content="#003999">
+  <meta name="description" content="Tan Musong — Bug开发工程师">
+  <link rel="icon" href="./images/favicon.ico" sizes="any" type="image/x-icon">
+  <title>TanMusong — Bug开发工程师</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css">
   <script src="./script.js" defer></script>
 </head>
 <body>
-  <header class="brand">
-    <img class="brand-logo" src="./images/tms-logo.png" alt="TMS">
+  <header class="topbar wrap">
+    <a class="brand" href="#home" aria-label="TanMusong 首页">
+      <img src="./images/tms-logo.svg" alt="TMS">
+    </a>
   </header>
-  <main class="main-content">
-    <img class="smile-logo" src="./images/smile.png" alt="Smiling face">
+
+  <main id="home">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span>STAY CURIOUS</span></p>
+        <h1 id="hero-title">你好，我是<br><span class="name">Tan Musong<span class="period">.</span></span></h1>
+        <p class="intro">保持好奇，保持热爱，<br>持续探索这个有趣的世界。</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#work">看看我的作品 <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="TMS 笑脸标志">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <span class="art-label label-top">竟然不可以运行，为什么呢？</span>
+        <span class="art-label label-bottom">竟然可以运行，为什么呢？</span>
+        <span class="art-star star-one">✳</span><span class="art-star star-two">✳</span>
+        <button class="smile-trigger" type="button" aria-label=""><img class="smile-logo" src="./images/smile.svg" alt=""></button>
+      </div>
+    </section>
+
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <div class="wrap work-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow dark-eyebrow">SIDE PROJECTS</p><h2 id="work-title">堆肥桶<span>（不是）</span></h2></div>
+        </div>
+        <div class="work-grid portfolio-grid" id="projects-grid" aria-live="polite"></div>
+        <p class="project-load-error" id="project-load-error" hidden>作品列表暂时加载失败，请稍后再试。</p>
+      </div>
+    </section>
+
+    <section class="about-section wrap" aria-label="关于我">
+      <div class="about-mark"><span>STILL<br>FIGURING<br><em>IT OUT</em></span><b>✳</b></div>
+      <div class="about-copy"><p class="eyebrow">Indie Developer · Game & Tooling Systems</p><p>擅长 CocosCreator、TypeScript、<br>NodeJS、和AI吵架、煮泡面...<br><span>不得不说，我煮的泡面，特别筋道</span></p></div>
+      <div class="about-stats"><div><strong>0</strong><span>焦虑值</span></div><div><strong>∞</strong><span>好奇心</span></div></div>
+    </section>
   </main>
-  <nav class="site-nav" aria-label="Main navigation">
-    <!-- <a href="http://github/">GITHUB</a>
-    <a href="http://blog/">BLOG</a>
-    <a href="http://works/">WORKS</a>
-    <a href="http://about/">ABOUT</a> -->
-  </nav>
+
+  <footer class="footer"><div class="wrap footer-inner"><a class="footer-logo" href="#home"><img src="./images/tms-logo.svg" alt="TMS"></a><nav aria-label="社交链接"><a href="https://github.com/TanMusong" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://x.com/MUSSSONG" target="_blank" rel="noreferrer">X ↗</a><a href="mailto:tanmusong@gmail.com">EMAIL ↗</a></nav><div class="footer-bottom"><span>© <span id="year">2026</span> TAN MUSONG</span><span>DESIGNED & BUILT WITH CURIOSITY <b>✳</b></span><a href="#home">BACK TO TOP ↑</a></div></div></footer>
+
+  <dialog class="project-dialog" aria-labelledby="project-detail-title">
+    <form method="dialog"><button class="qr-close" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+    <div class="project-gallery" id="project-gallery">
+      <img class="project-gallery-backdrop" id="project-gallery-backdrop" alt="" aria-hidden="true" draggable="false">
+      <img id="project-gallery-image" alt="" draggable="false">
+      <button class="gallery-nav gallery-nav-prev" id="gallery-prev" type="button" aria-label="上一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <button class="gallery-nav gallery-nav-next" id="gallery-next" type="button" aria-label="下一张"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      <div class="gallery-indicators" id="gallery-indicators" aria-label=""></div>
+    </div>
+    <section class="project-detail-content">
+      <p class="project-detail-status" id="project-detail-status"></p>
+      <h2 id="project-detail-title"></h2>
+      <div class="project-detail-language"><span>语言</span><strong id="project-detail-language"></strong></div>
+      <div class="project-detail-description" id="project-detail-description"></div>
+      <div class="project-detail-tags tag-row" id="project-detail-tags"></div>
+      <div class="project-detail-actions" id="project-detail-actions"></div>
+    </section>
+  </dialog>
+
+  <dialog class="qr-dialog" aria-labelledby="qr-title">
+    <form method="dialog"><button class="qr-close" aria-label="关闭"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></form>
+    <p class="eyebrow dark-eyebrow">SCAN TO PLAY</p>
+    <h2 id="qr-title">作品名称</h2>
+    <img class="qr-image" id="qr-image" alt="">
+    <p class="qr-note" id="qr-note"></p>
+  </dialog>
 </body>
 </html>
