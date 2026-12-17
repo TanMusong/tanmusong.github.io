@@ -37,7 +37,12 @@
       { "src": "./images/projects/live-buddy-screenshot-3.jpg" },
       { "src": "./images/projects/live-buddy-screenshot-4.jpg" }
     ],
-    "tags": ["VibeCoding", "Windows", "Docker"]
+    "tags": ["VibeCoding", "Windows", "Docker"],
+    "link": {
+      "label": "GitHub 项目主页",
+      "href": "https://github.com/TanMusong/live-buddy/",
+      "target": "_blank"
+    }
   },
   {
     "id": "block",
@@ -89,22 +94,27 @@
     ]
   },
   {
-    "id": "dev-game",
-    "name": "Project: FB",
-    "cover": "./images/projects/fb.png",
+    "id": "figurine_box",
+    "name": "盒理一下",
+    "cover": "./images/projects/figurine-box.png",
     "visualBackground": "#fdba20",
-    "summary": "三消堆叠",
-    "language": ["TypeScript"],
+    "summary": "三消堆叠游戏",
+    "language": ["VibeCoding", "JavaScript"],
     "status": "开发中",
     "description": "看到一个喜欢的UI设计图，就想给它做出来",
-    "detailDescription": "软著卡三个月了。",
+    "detailDescription": "软著卡三个月了。干脆改成web游戏发布抖音小站吧",
     "images": [
-      { "src": "./images/projects/fb-screenshot-1.jpg" }
-
+      { "src": "./images/projects/figurine-box-screenshot-1.jpg" },
+      { "src": "./images/projects/figurine-box-screenshot-2.jpg" },
+      { "src": "./images/projects/figurine-box-screenshot-3.jpg" }
     ],
-    "tags": ["CocosCreator", "小游戏"],
+    "tags": ["VibeCoding", "抖音小站"],
     "platforms": [
-      
+      {
+        "name": "抖音小站",
+        "qrImage": "./images/projects/figurine-box-qr.png",
+        "caption": "抖音扫一扫，查看作品"
+      }
     ]
   }
 ]
