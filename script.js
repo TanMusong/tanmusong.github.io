@@ -140,7 +140,9 @@ function renderGalleryImage(index) {
   galleryDragMoved = false;
   galleryOffset = { x: 0, y: 0 };
   const image = galleryImages[index];
+  projectGalleryBackdrop.src = '';
   projectGalleryBackdrop.src = image.src;
+  projectGalleryImage.src = '';
   projectGalleryImage.src = image.src;
   updateGalleryZoom();
   galleryIndicators.querySelectorAll('.gallery-indicator').forEach((indicator, indicatorIndex) => {
@@ -200,7 +202,8 @@ function moveGallery(direction) {
 }
 
 function openQrDialog(project, platform) {
-  qrTitle.textContent = `${project.name} · ${platform.name}`;
+  qrTitle.textContent = `${project.name}`;
+  qrImage.src = '';
   qrImage.src = platform.qrImage ?? platform.image;
   qrImage.alt = '';
   qrNote.textContent = platform.caption ?? `${platform.name} 扫码体验`;

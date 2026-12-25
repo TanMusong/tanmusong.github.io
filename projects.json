@@ -1,5 +1,29 @@
 [
   {
+    "id": "currently_working_on",
+    "name": "抖音小站",
+    "cover": "./images/projects/figurine-box-qr.png",
+    "visualBackground": "#003898",
+    "summary": "最近在做...",
+    "language": ["VibeCoding"],
+    "status": "最近在做",
+    "description": "给流量扶持？那就试试",
+    "detailDescription": "做不了擦边博主，要不，做个擦边游戏博主？",
+    "images": [
+      { "src": "./images/projects/currently_working_on_cover_1.png" },
+      { "src": "./images/projects/currently_working_on_cover_2.png" },
+      { "src": "./images/projects/currently_working_on_cover_3.png" }
+    ],
+    "tags": ["VibeCoding", "抖音小站"],
+    "platforms": [
+      {
+        "name": "抖音小站",
+        "qrImage": "./images/projects/figurine-box-qr.png",
+        "caption": "抖音扫一扫，查看作品"
+      }
+    ]
+  },
+  {
     "id": "vault-flow",
     "name": "Vault Flow",
     "cover": "./images/projects/vault-flow.png",
@@ -50,22 +74,18 @@
     "cover": "./images/projects/figurine-box.png",
     "visualBackground": "#fdba20",
     "summary": "三消堆叠游戏",
-    "language": ["VibeCoding"],
+    "language": ["TypeScript"],
     "status": "开发中",
     "description": "看到一个喜欢的UI设计图，就想给它做出来",
-    "detailDescription": "软著卡三个月了。干脆改成web游戏发布抖音小站吧",
+    "detailDescription": "平台审核中",
     "images": [
       { "src": "./images/projects/figurine-box-screenshot-1.jpg" },
       { "src": "./images/projects/figurine-box-screenshot-2.jpg" },
       { "src": "./images/projects/figurine-box-screenshot-3.jpg" }
     ],
-    "tags": ["VibeCoding", "抖音小站"],
+    "tags": ["CocosCreator", "小游戏"],
     "platforms": [
-      {
-        "name": "抖音小站",
-        "qrImage": "./images/projects/figurine-box-qr.png",
-        "caption": "抖音扫一扫，查看作品"
-      }
+      
     ]
   },
   {
